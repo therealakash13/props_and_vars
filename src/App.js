@@ -29,8 +29,7 @@ export default function App() {
           Matar Paneer
         </li>
       </ul>
-      <p>Copyright {currDate}</p>
-      <p></p>
+      <p style={{ color: "blue" }}>Copyright {currDate}</p>
     </div>
   );
 }
