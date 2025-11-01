@@ -17,6 +17,11 @@ body {
   text-align: center;
 }
 
+.App h1 {
+  font-weight: 700;
+  font-style: oblique;
+}
+
 .App img {
   width: 100px;
   height: 100px;

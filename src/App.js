@@ -2,10 +2,25 @@ import "./App.css";
 
 export default function App() {
   const name = "Akash";
+  let greeting = "";
+  let greetStyle = { color: "black" };
+  const currTime = new Date().getHours();
+
+  if (currTime >= 0 && currTime < 12) {
+    greeting = "Good Morning...";
+    greetStyle.color = "red";
+  } else if (currTime >= 12 && currTime < 18) {
+    greeting = "Good Afternoon...";
+    greetStyle.color = "green";
+  } else if (currTime >= 18) {
+    greeting = "Good Evening...";
+    greetStyle.color = "orange";
+  }
+
   const currDate = new Date().getFullYear();
   return (
     <div className="App">
-      <h1>Created by {name}</h1>
+      <h1 style={greetStyle}>{greeting}</h1>
       <ul>
         <li>
           <img
@@ -29,7 +44,9 @@ export default function App() {
           Matar Paneer
         </li>
       </ul>
-      <p style={{ color: "blue" }}>Copyright {currDate}</p>
+      <footer style={{ color: "blue", fontWeight: "500" }}>
+        Copyright {currDate} by <span style={{ color: "red" }}>{name}</span>
+      </footer>
     </div>
   );
 }
